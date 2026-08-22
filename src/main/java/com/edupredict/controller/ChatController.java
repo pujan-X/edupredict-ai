@@ -26,7 +26,7 @@ public class ChatController {
 
         if (apiKey == null || apiKey.isEmpty()) {
             
-            apiKey = "AIzaSyDRImHVJR_vWU_oL3Up--XeZ_wi0Q0AQPs";
+            apiKey = "enter you gemini key here";
         }
 
         return "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key="  + apiKey;
